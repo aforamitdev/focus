@@ -1,5 +1,7 @@
+use tauri::Runtime;
 
 #[tauri::command]
-fn init_timer_event<R: Runtime>(app: tauri::AppHandle<R>, window: tauri::Window<R>) -> Result<(), String> {
-  println!("timer event invoked!!!")
+pub fn init_timer_event<R: Runtime>(_app: tauri::AppHandle<R>, _window: tauri::Window<R>) -> Result<(), String> {
+    println!("init_time_event invoked!");
+    Ok(())
 }
